@@ -3,82 +3,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Meu Portfólio</title>
+  <title>Professor de Física</title>
 
   <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
     body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0f172a;
-      color: #e2e8f0;
-    }
-
-    header {
-      padding: 20px;
+      background: #0b0f19;
+      color: #e5e7eb;
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #020617;
-      border-bottom: 1px solid #1e293b;
-    }
-
-    header h1 {
-      margin: 0;
-      font-size: 20px;
-    }
-
-    nav a {
-      color: #94a3b8;
-      margin-left: 15px;
-      text-decoration: none;
-      transition: 0.3s;
-    }
-
-    nav a:hover {
-      color: #38bdf8;
+      justify-content: center;
+      padding: 40px 20px;
     }
 
     .container {
       max-width: 900px;
-      margin: auto;
-      padding: 40px 20px;
+      width: 100%;
     }
 
-    .hero {
-      margin-top: 60px;
+    /* PERFIL */
+    .profile {
+      text-align: center;
+      margin-bottom: 50px;
     }
 
-    .hero h2 {
-      font-size: 32px;
-      margin-bottom: 10px;
+    .profile img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #22c55e;
     }
 
-    .hero p {
-      color: #94a3b8;
+    .profile h1 {
+      margin-top: 15px;
+      font-size: 30px;
     }
 
-    .projects {
-      margin-top: 50px;
+    .profile p {
+      color: #9ca3af;
+      margin-top: 8px;
+    }
+
+    .links {
+      margin-top: 20px;
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 5px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background: #111827;
+      color: #e5e7eb;
+      text-decoration: none;
+      border: 1px solid #1f2937;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      border-color: #22c55e;
+      color: #22c55e;
+    }
+
+    /* SEÇÕES */
+    .section {
+      margin-top: 40px;
+    }
+
+    .section h2 {
+      margin-bottom: 15px;
+      font-size: 22px;
+      border-left: 4px solid #22c55e;
+      padding-left: 10px;
     }
 
     .card {
-      background: #020617;
+      background: #111827;
       padding: 20px;
       border-radius: 10px;
-      margin-bottom: 20px;
-      border: 1px solid #1e293b;
+      margin-bottom: 15px;
+      border: 1px solid #1f2937;
       transition: 0.3s;
     }
 
     .card:hover {
-      border-color: #38bdf8;
+      border-color: #22c55e;
       transform: translateY(-3px);
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-top: 10px;
+      color: #9ca3af;
     }
 
     footer {
       text-align: center;
-      padding: 30px;
-      color: #64748b;
+      margin-top: 50px;
+      color: #6b7280;
       font-size: 14px;
     }
   </style>
@@ -86,42 +114,77 @@
 
 <body>
 
-<header>
-  <h1>Seu Nome</h1>
-  <nav>
-    <a href="#">Início</a>
-    <a href="#">Projetos</a>
-    <a href="#">Contato</a>
-  </nav>
-</header>
-
 <div class="container">
 
-  <section class="hero">
-    <h2>Olá, eu sou você 👋</h2>
-    <p>Desenvolvedor | Estudante | Criador</p>
-  </section>
+  <!-- PERFIL -->
+  <div class="profile">
+    <img src="https://via.placeholder.com/150" alt="Sua foto">
+    <h1>Seu Nome</h1>
+    <p>Professor de Física | Ensino Médio & Preparatório</p>
 
-  <section class="projects">
-    <h3>Projetos</h3>
+    <div class="links">
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+      <a href="#">Contato</a>
+    </div>
+  </div>
+
+  <!-- SOBRE -->
+  <div class="section">
+    <h2>Sobre mim</h2>
+    <div class="card">
+      <p>
+        Sou professor de Física com foco em ensino claro, direto e aplicado.
+        Busco transformar conceitos complexos em algo simples e compreensível,
+        preparando alunos tanto para provas quanto para a vida.
+      </p>
+    </div>
+  </div>
+
+  <!-- ÁREAS -->
+  <div class="section">
+    <h2>Áreas de Ensino</h2>
+    <div class="card">
+      <ul>
+        <li>Mecânica (cinemática, dinâmica)</li>
+        <li>Termodinâmica</li>
+        <li>Óptica</li>
+        <li>Ondulatória</li>
+        <li>Eletromagnetismo</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- AULAS / PROJETOS -->
+  <div class="section">
+    <h2>Aulas & Projetos</h2>
 
     <div class="card">
-      <h4>Projeto 1</h4>
-      <p>Descrição simples do projeto.</p>
+      <h3>Projeto Física Aplicada</h3>
+      <p>Aulas voltadas para aplicações práticas da Física no cotidiano.</p>
     </div>
 
     <div class="card">
-      <h4>Projeto 2</h4>
-      <p>Outro projeto interessante.</p>
+      <h3>Preparatório para Concursos</h3>
+      <p>Treinamento focado em questões de prova e resolução rápida.</p>
     </div>
 
-  </section>
+  </div>
+
+  <!-- CONTATO -->
+  <div class="section">
+    <h2>Contato</h2>
+    <div class="card">
+      <p>Email: seuemail@email.com</p>
+      <p>WhatsApp: (xx) xxxxx-xxxx</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 - Seu Nome | Professor de Física
+  </footer>
 
 </div>
-
-<footer>
-  © 2026 - Seu nome
-</footer>
 
 </body>
 </html>
